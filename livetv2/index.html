@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="LiveStream - Watch Live TV Channels Free" />
+    <title>LiveStream — Watch Live TV</title>
+    <link
+      href="https://unpkg.com/video.js@8.6.1/dist/video-js.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      html, body { background: #0a0a0a; color: #fff; font-family: Arial, sans-serif; }
+      ::-webkit-scrollbar { width: 4px; height: 4px; }
+      ::-webkit-scrollbar-track { background: #111; }
+      ::-webkit-scrollbar-thumb { background: #e50914; border-radius: 4px; }
+
+      .vjs-big-play-button {
+        border-radius: 50% !important;
+        width: 70px !important;
+        height: 70px !important;
+        line-height: 70px !important;
+        top: 50% !important;
+        left: 50% !important;
+        transform: translate(-50%, -50%) !important;
+        margin: 0 !important;
+        background: rgba(229,9,20,0.8) !important;
+        border: 2px solid white !important;
+      }
+      .vjs-play-progress { background: #e50914 !important; }
+      .vjs-volume-level { background: #e50914 !important; }
+      .vjs-control-bar {
+        background: linear-gradient(transparent, rgba(0,0,0,0.9)) !important;
+        height: 50px !important;
+      }
+
+      @keyframes pulseglow {
+        0%, 100% { box-shadow: 0 0 4px 1px rgba(229,9,20,0.7); }
+        50% { box-shadow: 0 0 14px 4px rgba(229,9,20,1); }
+      }
+      .pulse-glow { animation: pulseglow 2s ease-in-out infinite; }
+
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .spin { animation: spin 1s linear infinite; }
+
+      @keyframes shimmer {
+        0% { background-position: -400px 0; }
+        100% { background-position: 400px 0; }
+      }
+      .skeleton {
+        background: linear-gradient(90deg, #1a1a1a 25%, #2a2a2a 50%, #1a1a1a 75%);
+        background-size: 400px 100%;
+        animation: shimmer 1.4s infinite;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/iptv-proxy/:path*",
+      "destination": "https://iptv-org.github.io/:path*"
+    }
+  ]
+}
